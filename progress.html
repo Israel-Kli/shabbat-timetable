@@ -27,6 +27,30 @@
         margin-top: 2px;
       }
 
+      .trk-extended {
+        margin: 6px 14px 0;
+        padding: 5px 10px;
+        background: #b3261e;
+        border-radius: 8px;
+        color: #fff;
+        font-size: 17px;
+        font-weight: 800;
+        text-align: center;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .trk-extended span {
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      body.mode-eco .trk-extended {
+        background: white;
+        border: 2px solid #333;
+        color: #222;
+      }
+
       .trk-stats {
         display: flex;
         justify-content: center;
@@ -73,7 +97,7 @@
         vertical-align: middle;
       }
 
-      /* 25 date columns only fit side by side with the labels turned upright */
+      /* 27 date columns only fit side by side with the labels turned upright */
       .trk-table th.trk-col {
         padding: 3px 0;
         vertical-align: bottom;
@@ -134,7 +158,7 @@
       }
 
       .trk-name {
-        width: 160px;
+        width: 180px;
         text-align: right;
         font-size: 15px;
         font-weight: 500;
@@ -339,7 +363,7 @@
                   מבצע תפילה בציבור <span class="parasha-value">לוח התקדמות</span>
                 </div>
                 <div class="trk-subtitle">
-                  מט״ו באב תשפ״ו ועד כ״ד טבת תשפ״ז · עדכון אחרון: <span id="trk-last"></span>
+                  מט״ו באב תשפ״ו ועד י׳ שבט תשפ״ז · עדכון אחרון: <span id="trk-last"></span>
                 </div>
               </div>
             </div>
@@ -347,9 +371,13 @@
 
           <div class="decorative-line"></div>
 
+          <div class="trk-extended">
+            🎉 המבצע הוארך בשבועיים! עד י׳ שבט <span>(במקום <s>כ״ד טבת</s>)</span> · עוד הזדמנויות לזכות!
+          </div>
+
           <div class="trk-stats">
             <div class="trk-stat">
-              <div class="trk-stat-num" id="stat-total">25</div>
+              <div class="trk-stat-num" id="stat-total">27</div>
               <div class="trk-stat-label">שבתות וימים טובים במבצע</div>
             </div>
             <div class="trk-stat">
@@ -395,7 +423,7 @@
 
     <script>
       // ── Data ──────────────────────────────────────────────────────────────
-      // Every Shabbat / Yom Tov of the campaign (מט״ו באב ועד כ״ד טבת) is listed.
+      // Every Shabbat / Yom Tov of the campaign (מט״ו באב ועד י׳ שבט) is listed.
       // To update: add `names` (everyone who met the conditions) to the next
       // occasion; entries without `names` are still to come. Everything else is derived.
       // For a Yom Tov (no parasha), add label: '...' used in the update line.
@@ -708,6 +736,8 @@
           ],
         },
         { date: 'כ״ג טבת', parasha: 'שמות' },
+        { date: 'א׳ שבט', parasha: 'וארא' },
+        { date: 'ח׳ שבט', parasha: 'בא' },
       ];
 
       // ── Render ────────────────────────────────────────────────────────────
@@ -785,7 +815,7 @@
       document.getElementById('trk-message').innerHTML =
         'כל שבת נספרת. נותרו <b>' +
         remaining +
-        ' שבתות וימים טובים</b> עד כ״ד טבת.' +
+        ' שבתות וימים טובים</b> עד י׳ שבט.' +
         stillOpen +
         ' וכל מי שמתפלל עם המניין, מסיים יחד עם החזן ״נשמת כל חי״ ונשאר עד סוף התפילה, מקבל גם חפיסת שוקולד פרימיום בכל שבת.';
 

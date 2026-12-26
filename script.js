@@ -108,8 +108,8 @@ function setPromoRowVisible(visible, includeChocolates = true) {
   const condition = document.getElementById('promo-campaign-condition');
   if (condition) {
     condition.innerHTML = includeChocolates
-      ? 'מט״ו באב ועד כ״ד טבת יש <strong>25 שבתות וימים טובים</strong>. המתפללים עם הציבור בתנאים דלעיל:'
-      : 'מט״ו באב ועד כ״ד טבת יש <strong>25 שבתות וימים טובים</strong>.<br>מי שמתפלל עם המניין, <strong>מסיים יחד עם החזן ״נשמת כל חי״ ונשאר עד סוף התפילה</strong>:';
+      ? 'מט״ו באב ועד <s>כ״ד טבת</s> <strong>י׳ שבט</strong> יש <strong>27 שבתות וימים טובים</strong> (במקום 25). המתפללים עם הציבור בתנאים דלעיל:'
+      : 'מט״ו באב ועד <s>כ״ד טבת</s> <strong>י׳ שבט</strong> יש <strong>27 שבתות וימים טובים</strong> (במקום 25).<br>מי שמתפלל עם המניין, <strong>מסיים יחד עם החזן ״נשמת כל חי״ ונשאר עד סוף התפילה</strong>:';
   }
 }
 
